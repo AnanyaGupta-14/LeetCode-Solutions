@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/AnanyaGupta-14/LeetCode-Solutions/tree/master/0048-rotate-image) |
 | [0118-pascals-triangle](https://github.com/AnanyaGupta-14/LeetCode-Solutions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/AnanyaGupta-14/LeetCode-Solutions/tree/master/0119-pascals-triangle-ii) |
+| [0204-count-primes](https://github.com/AnanyaGupta-14/LeetCode-Solutions/tree/master/0204-count-primes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/AnanyaGupta-14/LeetCode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0704-binary-search](https://github.com/AnanyaGupta-14/LeetCode-Solutions/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/AnanyaGupta-14/LeetCode-Solutions/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/AnanyaGupta-14/LeetCode-Solutions/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/AnanyaGupta-14/LeetCode-Solutions/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/AnanyaGupta-14/LeetCode-Solutions/tree/master/0069-sqrtx) |
+| [0204-count-primes](https://github.com/AnanyaGupta-14/LeetCode-Solutions/tree/master/0204-count-primes) |
 | [0441-arranging-coins](https://github.com/AnanyaGupta-14/LeetCode-Solutions/tree/master/0441-arranging-coins) |
 | [0507-perfect-number](https://github.com/AnanyaGupta-14/LeetCode-Solutions/tree/master/0507-perfect-number) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/AnanyaGupta-14/LeetCode-Solutions/tree/master/3345-smallest-divisible-digit-product-i) |
@@ -80,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/AnanyaGupta-14/LeetCode-Solutions/tree/master/0204-count-primes) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/AnanyaGupta-14/LeetCode-Solutions/tree/master/3345-smallest-divisible-digit-product-i) |
 ## String
 |  |
@@ -98,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/AnanyaGupta-14/LeetCode-Solutions/tree/master/0204-count-primes) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/AnanyaGupta-14/LeetCode-Solutions/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Two Pointers
 |  |
@@ -115,4 +119,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/AnanyaGupta-14/LeetCode-Solutions/tree/master/0069-sqrtx) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/AnanyaGupta-14/LeetCode-Solutions/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/AnanyaGupta-14/LeetCode-Solutions/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/AnanyaGupta-14/LeetCode-Solutions/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->

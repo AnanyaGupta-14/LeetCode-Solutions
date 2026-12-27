@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/AnanyaGupta-14/LeetCode-Solutions/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/AnanyaGupta-14/LeetCode-Solutions/tree/master/0069-sqrtx) |
 | [0441-arranging-coins](https://github.com/AnanyaGupta-14/LeetCode-Solutions/tree/master/0441-arranging-coins) |
+| [0507-perfect-number](https://github.com/AnanyaGupta-14/LeetCode-Solutions/tree/master/0507-perfect-number) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/AnanyaGupta-14/LeetCode-Solutions/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/AnanyaGupta-14/LeetCode-Solutions/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Matrix
